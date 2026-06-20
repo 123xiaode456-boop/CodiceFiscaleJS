@@ -5,7 +5,7 @@
   "main": "build/index.js",
   "repository": {
     "type": "git",
-    "url": "git://github.com/bionicvapourboy/CodiceFiscaleJS"
+    "url": "git+https://github.com/bionicvapourboy/CodiceFiscaleJS.git"
   },
   "directories": {
     "test": "tests"
